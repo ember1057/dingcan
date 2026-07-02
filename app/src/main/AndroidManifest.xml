@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Dingcan"
+        tools:targetApi="31">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+
+        <!-- 购物车 -->
+        <activity
+            android:name=".activity.CartActivity"
+            android:exported="false"
+            android:label="购物车"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- 商家详情 -->
+        <activity
+            android:name=".activity.MerchantActivity"
+            android:exported="false"
+            android:label="商家详情"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- 菜品详情 -->
+        <activity
+            android:name=".activity.DishDetailActivity"
+            android:exported="false"
+            android:label="菜品详情"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- 确认订单 -->
+        <activity
+            android:name=".activity.CheckoutActivity"
+            android:exported="false"
+            android:label="确认订单"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- 订单详情 -->
+        <activity
+            android:name=".activity.OrderDetailActivity"
+            android:exported="false"
+            android:label="订单详情"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- 地址管理 -->
+        <activity
+            android:name=".activity.AddressActivity"
+            android:exported="false"
+            android:label="收货地址"
+            android:parentActivityName=".MainActivity" />
+    </application>
+
+</manifest>
